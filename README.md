@@ -14,6 +14,8 @@ git clone https://github.com/tvppscom/muse-rss-reader.git ~/workspace/custom-ski
 
 ```bash
 python3 scripts/rssread.py https://blog.tvpps.com/feed/ --count 10 [--json]
+# v1.1: 多个订阅源一起读；--new 只显示没看过的新文章（记录在当前目录 .rss-reader-seen.json）
+python3 scripts/rssread.py <源1> <源2> --new
 ```
 
 ## 许可
