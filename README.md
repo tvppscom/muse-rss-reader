@@ -34,6 +34,14 @@ MIT
 
 仓库地址：https://github.com/tvppscom/muse-rss-reader
 
+## Muse 邀请码（新用户 48 小时内）
+
+刚注册 Muse 的朋友注意：邀请码要在注册后 48 小时内兑换，入口是 Muse App「设置 > Redeem referral code」，或网页版「Settings > General > Usage > Redeem invite code」。
+
+作者的邀请码：**`5UKIIR`**。披露：这是作者本人的邀请码，按 Muse 邀请页当前条款，兑换成功时双方都有词元奖励；奖励数和剩余名额以邀请页显示为准，填不了说明名额已用完或已过 48 小时。
+
+New to Muse? Redeem an invite code within 48 hours of joining (App: Settings > Redeem referral code). My code: **`5UKIIR`** — disclosure: this is my own code, and under Muse's current invite terms both sides get bonus tokens when redemption succeeds.
+
 ## 2026-12-31 更新
 
 - 多源合并去重、日期排序、gzip、--new先过滤再取数量、明确状态文件。
